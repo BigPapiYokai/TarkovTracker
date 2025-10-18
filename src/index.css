@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: custom home page background */
+.home-bg {
+  background-image: url('/images/home.png');
+  background-size: cover;
+  background-position: center;
+}
